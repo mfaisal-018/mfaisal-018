@@ -1,14 +1,15 @@
 ## Hi there 👋
-I am Mohammad Faisal Md Mohsin Kabir, a dynamic AI researcher specializing in machine learning and deep learning, recognized for my impactful publications. Committed to pushing the boundaries of technology, I continuously seek new horizons in research.
+I am Mohammad Faisal , a dynamic AI researcher specializing in machine learning and deep learning, recognized for my impactful publications. Committed to pushing the boundaries of technology, I continuously seek new horizons in research.
 
 Professionally, I have thrived in research and teaching roles, demonstrating expertise in programming and ML-DL tools. I am now contributing more in the field of networking, leveraging machine learning and deep learning to pioneer advancements in AI, networking, and robotics—with the goal of creating technologies that positively impact society.
 
+
 - 🔭 I’m currently working on Research paper in the field of Ai, ML
 - 🌱 I’m currently learning Ai, ML
-- 💬 Ask me about ...
 - 📫 How to reach me: faisalm3192@gmail.com
-- 😄 Pronouns: Faisal
-- ⚡ Fun fact: Learning new things with me full of fun and practical.
+- 👯 I’m looking to collaborate on Research paper in the field of Ai, ML
+  
+          °Send ideas to faisalm3192@gmail.com
 
 
 
